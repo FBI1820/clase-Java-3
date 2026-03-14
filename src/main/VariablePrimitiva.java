@@ -1,24 +1,19 @@
 package main;
 
-
-
-
-import javax.swing.*;
+import javax.swing.JOptionPane;
+// El Scanner no es necesario si usas JOptionPane, pero lo dejamos si así lo prefieres
 import java.util.Scanner;
+
 public class VariableReferencia {
 
     public static void main(String[] args) {
-        //Scanner leer = new Scanner(System.in);
-        //System.out.println("Dime tu nombre: ");
-        //String nombre= leer.nextLine();
+        // Se mantiene tu lógica original de JOptionPane
         String nombre = JOptionPane.showInputDialog("Dime tu nombre: ");
-        String mensaje = "Hola " + nombre;
 
-        JOptionPane.showMessageDialog(null,  mensaje+"Bienvenido a UAM");
+        // Añadimos un espacio después de 'nombre' para que no se pegue con 'Bienvenido'
+        String mensaje = "Hola " + nombre + " ";
 
-
-
-
-
+        // Se corrigió la concatenación para que sea legible
+        JOptionPane.showMessageDialog(null, mensaje + "Bienvenido a UAM");
     }
 }
