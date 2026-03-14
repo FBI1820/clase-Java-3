@@ -16,7 +16,6 @@ public class VariablePrimitiva {
 
         String nombre = "Dominick";
         System.out.println("El nombre es: " + nombre);
-
-
     }
 }
+
