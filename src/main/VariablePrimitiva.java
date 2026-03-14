@@ -1,11 +1,10 @@
 package main;
 
 
-package main;
+
 
 import javax.swing.*;
 import java.util.Scanner;
-
 public class VariableReferencia {
 
     public static void main(String[] args) {
