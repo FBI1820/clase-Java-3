@@ -6,7 +6,7 @@ public class VariableReferencia {
 
     public static void main(String[] args) {
         // Opción con JOptionPane
-       String nombre = JOptionPane.showInputDialog("Dime tu nombre: ");
+       //String nombre = JOptionPane.showInputDialog("Dime tu nombre: ");
      //   String mensaje = "Hola " + nombre + ". Bienvenido a UAM";
 
        // JOptionPane.showMessageDialog(null, mensaje);
