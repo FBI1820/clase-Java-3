@@ -18,4 +18,3 @@ public class VariablePrimitiva {
         System.out.println("El nombre es: " + nombre);
     }
 }
-
